@@ -180,20 +180,3 @@ if (typeof gallery.showModal === 'function') {
     }
   });
 }
-
-const pathFilters = document.querySelector('.path-filters');
-const pathButtons = [...pathFilters.querySelectorAll('button')];
-const pathCards = [...document.querySelectorAll('[data-path]')];
-pathFilters.hidden = false;
-pathFilters.addEventListener('click', event => {
-  const button = event.target.closest('[data-path-filter]');
-  if (!button) return;
-  const selected = button.dataset.pathFilter;
-  pathButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  pathCards.forEach(card => {
-    card.hidden = selected !== 'all' && card.dataset.path !== selected;
-    if (!card.hidden && !motion.matches) {
-      card.animate([{ opacity: .45 }, { opacity: 1 }], { duration: 260 });
-    }
-  });
-});
