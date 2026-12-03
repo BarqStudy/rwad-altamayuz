@@ -12,6 +12,7 @@
 <body>
 <a class="skip" href="#main">تجاوز إلى المحتوى</a>
 <header>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <div class="top"><div class="wrap"><span data-icon="pin"></span> نجران، المملكة العربية السعودية <span class="dot"></span> حي الضباط</div></div>
   <div class="nav wrap">
     <a class="brand" href="#home"><img src="assets/logo.webp" alt="شعار مدارس رواد التميز"><span><strong>مدارس رواد التميز</strong><small>للتعليم</small></span></a>
@@ -32,9 +33,11 @@
       <div class="actions"><a href="#visit" class="button primary"><span data-icon="calendar"></span> احجز زيارة للمدرسة</a><a href="#departments" class="button outline">استكشف الأقسام <span data-icon="arrow"></span></a></div>
     </div>
     <figure class="hero-photo">
+      <span class="hero-spark" aria-hidden="true" data-icon="spark"></span>
       <img src="assets/school-life.webp" alt="أطفال يشاركون في نشاط جماعي في مدارس رواد التميز" fetchpriority="high">
       <figcaption><span class="photo-icon" data-icon="spark"></span><span><strong>لحظات من حياة الرواد</strong><small>من أنشطة المدرسة</small></span></figcaption>
     </figure>
+    <a class="hero-scroll" href="#departments"><span data-icon="down"></span> استكشف المدرسة</a>
   </div>
 </section>
 <section class="section wrap" id="departments">
@@ -52,16 +55,26 @@
 <section class="section wrap" id="facilities">
   <div class="section-heading"><p class="eyebrow"><span></span> مرافق المدرسة</p><h2>مساحات للتعلّم والحركة</h2></div>
   <div class="cards facilities">
-    <article class="card"><img src="assets/classroom.webp" loading="lazy" alt="فصل دراسي بمقاعد زرقاء وشاشة عرض"><div><h3>الفصول الدراسية</h3><p>فصول مجهّزة بوسائل عرض وتقنيات تعليمية.</p></div></article>
-    <article class="card"><img src="assets/sports.webp" loading="lazy" alt="ملعب مدرسي خارجي"><div><h3>الملاعب والمرافق الرياضية</h3><p>مساحات مخصصة للحركة والأنشطة الرياضية.</p></div></article>
-    <article class="card"><img src="assets/pool.webp" loading="lazy" alt="مسبح داخلي"><div><h3>المسابح</h3><p>مسابح تعليمية وعلاجية بحسب الملف التعريفي.</p></div></article>
+    <article class="card"><img src="assets/classroom.webp" loading="lazy" alt="فصل دراسي بمقاعد زرقاء وشاشة عرض"><div><h3>الفصول الدراسية</h3><p>فصول مجهّزة بوسائل عرض وتقنيات تعليمية.</p><button class="facility-open" type="button" hidden>عرض الصورة <span data-icon="expand"></span></button></div></article>
+    <article class="card"><img src="assets/sports.webp" loading="lazy" alt="ملعب مدرسي خارجي"><div><h3>الملاعب والمرافق الرياضية</h3><p>مساحات مخصصة للحركة والأنشطة الرياضية.</p><button class="facility-open" type="button" hidden>عرض الصورة <span data-icon="expand"></span></button></div></article>
+    <article class="card"><img src="assets/pool.webp" loading="lazy" alt="مسبح داخلي"><div><h3>المسابح</h3><p>مسابح تعليمية وعلاجية بحسب الملف التعريفي.</p><button class="facility-open" type="button" hidden>عرض الصورة <span data-icon="expand"></span></button></div></article>
   </div>
 </section>
+<dialog class="gallery" aria-labelledby="gallery-title">
+  <div class="gallery-bar"><h3 id="gallery-title"></h3><button type="button" class="gallery-close" aria-label="إغلاق المعرض" data-icon="close" autofocus></button></div>
+  <img class="gallery-image" alt="">
+  <div class="gallery-controls">
+    <button type="button" class="gallery-prev"><span data-icon="arrow"></span> السابقة</button>
+    <span class="gallery-counter" aria-live="polite"></span>
+    <button type="button" class="gallery-next">التالية <span data-icon="arrow"></span></button>
+  </div>
+</dialog>
 <section class="visit" id="visit"><div class="wrap visit-grid">
   <div class="visit-copy"><p class="eyebrow"><span></span> زيارة المدرسة</p><h2>تعرّفوا علينا<br>عن قرب.</h2><p>اختاروا القسم واليوم المفضّل لطلب جولة تعريفية. الموعد يصبح مؤكدًا بعد مراجعة المدرسة للطلب والتواصل معكم.</p>
   <a class="location" href="https://www.google.com/maps/search/?api=1&amp;query=مدارس+رواد+التميز+حي+الضباط+نجران" target="_blank" rel="noopener"><span data-icon="pin"></span><span><strong>موقع المدرسة</strong><small>نجران، حي الضباط، شارع أبو بكر الصديق</small></span><span data-icon="arrow"></span></a></div>
   <form id="visit-form" action="/api/visits" method="post">
     <h3>طلب موعد زيارة</h3><p>يُعبّأ النموذج بواسطة ولي الأمر.</p>
+    <p id="selected-department" class="selected-department" hidden aria-live="polite"></p>
     <fieldset>
     <div class="fields">
     <label>اسم ولي الأمر<input name="name" autocomplete="name" placeholder="الاسم الكامل" required minlength="2" maxlength="100"></label>
