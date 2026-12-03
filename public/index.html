@@ -28,7 +28,7 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow"><span></span> مدارس رواد التميز للتعليم</p>
-      <h1>بداية واثقة،<br><em>لمستقبل متميّز.</em></h1>
+      <h1>رحلة تعليمية<br><em>تبدأ من هنا.</em></h1>
       <p class="intro">مدرسة في نجران تُعنى بتأسيس أبنائكم وبناتكم في بيئة آمنة، من الحضانة ورياض الأطفال حتى المرحلة الابتدائية، مع قسم متخصص للتربية الخاصة.</p>
       <div class="actions"><a href="#visit" class="button primary"><span data-icon="calendar"></span> احجز زيارة للمدرسة</a><a href="#departments" class="button outline">استكشف الأقسام <span data-icon="arrow"></span></a></div>
     </div>
@@ -41,11 +41,17 @@
   </div>
 </section>
 <section class="section wrap" id="departments">
-  <div class="section-heading"><p class="eyebrow"><span></span> الأقسام التعليمية</p><h2>لكل مرحلة بداية تليق بها</h2><p>تعرّف على الأقسام، واختر القسم الذي ترغب بالتعرّف عليه خلال زيارتك.</p></div>
-  <div class="cards">
-    <article class="card"><div class="tile peach" data-icon="sun"></div><h3>الحضانة ورياض الأطفال</h3><p>بداية محببة يتعلّم فيها الأطفال باللعب والاستكشاف والتفاعل مع أقرانهم.</p><a href="#visit" data-department="early">اطلب زيارة القسم <span data-icon="arrow"></span></a></article>
-    <article class="card"><div class="tile blue" data-icon="book"></div><h3>المرحلة الابتدائية</h3><p>تأسيس للبنين والبنات في اللغة العربية والإنجليزية والرياضيات والقرآن الكريم.</p><a href="#visit" data-department="primary">اطلب زيارة القسم <span data-icon="arrow"></span></a></article>
-    <article class="card"><div class="tile lilac" data-icon="heart"></div><h3>التربية الخاصة</h3><p>قسم للبنين والبنات يراعي الاحتياجات التعليمية المختلفة ويدعم تنمية المهارات.</p><a href="#visit" data-department="special">اطلب زيارة القسم <span data-icon="arrow"></span></a></article>
+  <div class="section-heading"><p class="eyebrow"><span></span> الأقسام التعليمية</p><h2>استكشف المسارات التعليمية</h2><p>تعرّف على الأقسام، واختر القسم الذي ترغب بالتعرّف عليه خلال زيارتك.</p></div>
+  <div class="path-filters" role="group" aria-label="تصفية المسارات التعليمية" hidden>
+    <button type="button" data-path-filter="all" aria-pressed="true">كل المسارات</button>
+    <button type="button" data-path-filter="early" aria-pressed="false">الطفولة المبكرة</button>
+    <button type="button" data-path-filter="primary" aria-pressed="false">الابتدائية</button>
+    <button type="button" data-path-filter="special" aria-pressed="false">التربية الخاصة</button>
+  </div>
+  <div class="cards path-cards">
+    <article class="card" data-path="early"><div class="tile peach" data-icon="sun"></div><h3>الحضانة ورياض الأطفال</h3><p>بداية محببة يتعلّم فيها الأطفال باللعب والاستكشاف والتفاعل مع أقرانهم.</p><a href="#visit" data-department="early">اطلب زيارة القسم <span data-icon="arrow"></span></a></article>
+    <article class="card" data-path="primary"><div class="tile blue" data-icon="book"></div><h3>المرحلة الابتدائية</h3><p>تأسيس للبنين والبنات في اللغة العربية والإنجليزية والرياضيات والقرآن الكريم.</p><a href="#visit" data-department="primary">اطلب زيارة القسم <span data-icon="arrow"></span></a></article>
+    <article class="card" data-path="special"><div class="tile lilac" data-icon="heart"></div><h3>التربية الخاصة</h3><p>قسم للبنين والبنات يراعي الاحتياجات التعليمية المختلفة ويدعم تنمية المهارات.</p><a href="#visit" data-department="special">اطلب زيارة القسم <span data-icon="arrow"></span></a></article>
   </div>
 </section>
 <section class="services" id="services"><div class="wrap service-grid">

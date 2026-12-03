@@ -181,3 +181,43 @@ nav a:hover::after,nav a.active::after{transform:scaleX(1)}
  .card.awaiting-reveal{transform:none}
  .card.revealed{animation-name:fade-in}
 }
+
+/* Educational catalog */
+.hero{
+  background:radial-gradient(ellipse at 8% 82%,#d9eaff,transparent 50%),
+    radial-gradient(ellipse at 95% 4%,#fff0dd,transparent 43%),#f4f8fd;
+  color:var(--ink);
+  padding-top:64px;
+}
+.hero::before{
+  background-image:radial-gradient(#25569736 1px,transparent 1px);
+  background-size:19px 19px;
+  mask-image:linear-gradient(115deg,black,transparent 58%);
+}
+.hero .eyebrow{color:#984711}
+.hero h1 em{color:#1458a2}
+.hero .intro{color:#425975}
+.hero .primary{background:var(--blue);color:white}
+.hero .primary:hover{background:#103e75}
+.hero .outline{color:#163f6d;border-color:#b9cde5;background:#ffffff96}
+.hero .outline:hover{background:white}
+.hero-photo{padding:11px;background:#fff;border:1px solid #cddff4;border-radius:24px;box-shadow:0 20px 55px #163d6b23}
+.hero-photo::before{border-color:#7ca7d3}
+.hero-photo img{border-radius:16px;box-shadow:none}
+.hero-photo figcaption{bottom:24px;inset-inline-start:24px}
+.hero-scroll{color:#30577e}
+#departments .section-heading,#facilities .section-heading{text-align:start}
+.path-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.path-filters button{
+  border:1px solid #c9daeb;border-radius:100px;background:white;color:#244567;
+  padding:7px 16px;font-weight:600;transition:color .2s,background .2s,border-color .2s;
+}
+.path-filters button:hover{border-color:#1458a2}
+.path-filters button[aria-pressed=true]{color:#fff;background:#1458a2;border-color:#1458a2}
+.path-cards .card{--card-tint:#fff3e3;display:flex;flex-direction:column;align-items:flex-start;min-height:225px;background:linear-gradient(180deg,var(--card-tint),#fff 53%)}
+.path-cards .card[data-path=primary]{--card-tint:#eaf4ff}
+.path-cards .card[data-path=special]{--card-tint:#f2edfb}
+.path-cards .tile{border:1px solid #213e6212;background:white}
+.path-cards .card p{margin-bottom:14px}
+.path-cards .card a{margin-top:auto;padding-block:6px}
+@media(max-width:720px){.hero{padding-top:37px}.path-cards .card{min-height:0}}
