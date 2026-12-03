@@ -43,8 +43,15 @@ document.querySelectorAll('[data-department]').forEach(link => {
   link.addEventListener('click', () => { form.elements.department.value = link.dataset.department; });
 });
 
+const staticPreview = new URL('.', window.location.href).pathname.endsWith('/public/');
+if (staticPreview) {
+  form.querySelector('fieldset').disabled = true;
+  status.textContent = 'يُعرض النموذج للتعريف بخطوات الحجز. استقبال الطلبات يحتاج إلى تشغيل خادم الحجز.';
+}
+
 form.addEventListener('submit', async event => {
   event.preventDefault();
+  if (staticPreview) return;
   submit.disabled = true;
   status.textContent = 'جارٍ إرسال طلب الزيارة…';
   delete status.dataset.error;

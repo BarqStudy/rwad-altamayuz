@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="تعرّف على مدارس رواد التميز للتعليم في نجران، واستكشف المراحل التعليمية والمرافق واطلب موعد زيارة.">
 <title>مدارس رواد التميز للتعليم | نجران</title>
-<link rel="icon" href="/assets/logo.webp">
-<link rel="stylesheet" href="/style.css">
-<script src="/app.js" defer></script>
+<link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">تجاوز إلى المحتوى</a>
 <header>
   <div class="top"><div class="wrap"><span data-icon="pin"></span> نجران، المملكة العربية السعودية <span class="dot"></span> حي الضباط</div></div>
   <div class="nav wrap">
-    <a class="brand" href="#home"><img src="/assets/logo.webp" alt="شعار مدارس رواد التميز"><span><strong>مدارس رواد التميز</strong><small>للتعليم</small></span></a>
+    <a class="brand" href="#home"><img src="assets/logo.webp" alt="شعار مدارس رواد التميز"><span><strong>مدارس رواد التميز</strong><small>للتعليم</small></span></a>
     <button class="menu" aria-expanded="false" aria-controls="links" type="button" aria-label="القائمة" data-icon="menu"></button>
     <nav id="links" aria-label="التنقل الرئيسي">
       <a href="#home" class="active">الرئيسية</a><a href="#departments">الأقسام التعليمية</a><a href="#services">الخدمات</a><a href="#facilities">المرافق</a>
@@ -32,7 +32,7 @@
       <div class="actions"><a href="#visit" class="button primary"><span data-icon="calendar"></span> احجز زيارة للمدرسة</a><a href="#departments" class="button outline">استكشف الأقسام <span data-icon="arrow"></span></a></div>
     </div>
     <figure class="hero-photo">
-      <img src="/assets/school-life.webp" alt="أطفال يشاركون في نشاط جماعي في مدارس رواد التميز" fetchpriority="high">
+      <img src="assets/school-life.webp" alt="أطفال يشاركون في نشاط جماعي في مدارس رواد التميز" fetchpriority="high">
       <figcaption><span class="photo-icon" data-icon="spark"></span><span><strong>لحظات من حياة الرواد</strong><small>من أنشطة المدرسة</small></span></figcaption>
     </figure>
   </div>
@@ -52,9 +52,9 @@
 <section class="section wrap" id="facilities">
   <div class="section-heading"><p class="eyebrow"><span></span> مرافق المدرسة</p><h2>مساحات للتعلّم والحركة</h2></div>
   <div class="cards facilities">
-    <article class="card"><img src="/assets/classroom.webp" loading="lazy" alt="فصل دراسي بمقاعد زرقاء وشاشة عرض"><div><h3>الفصول الدراسية</h3><p>فصول مجهّزة بوسائل عرض وتقنيات تعليمية.</p></div></article>
-    <article class="card"><img src="/assets/sports.webp" loading="lazy" alt="ملعب مدرسي خارجي"><div><h3>الملاعب والمرافق الرياضية</h3><p>مساحات مخصصة للحركة والأنشطة الرياضية.</p></div></article>
-    <article class="card"><img src="/assets/pool.webp" loading="lazy" alt="مسبح داخلي"><div><h3>المسابح</h3><p>مسابح تعليمية وعلاجية بحسب الملف التعريفي.</p></div></article>
+    <article class="card"><img src="assets/classroom.webp" loading="lazy" alt="فصل دراسي بمقاعد زرقاء وشاشة عرض"><div><h3>الفصول الدراسية</h3><p>فصول مجهّزة بوسائل عرض وتقنيات تعليمية.</p></div></article>
+    <article class="card"><img src="assets/sports.webp" loading="lazy" alt="ملعب مدرسي خارجي"><div><h3>الملاعب والمرافق الرياضية</h3><p>مساحات مخصصة للحركة والأنشطة الرياضية.</p></div></article>
+    <article class="card"><img src="assets/pool.webp" loading="lazy" alt="مسبح داخلي"><div><h3>المسابح</h3><p>مسابح تعليمية وعلاجية بحسب الملف التعريفي.</p></div></article>
   </div>
 </section>
 <section class="visit" id="visit"><div class="wrap visit-grid">
@@ -62,6 +62,7 @@
   <a class="location" href="https://www.google.com/maps/search/?api=1&amp;query=مدارس+رواد+التميز+حي+الضباط+نجران" target="_blank" rel="noopener"><span data-icon="pin"></span><span><strong>موقع المدرسة</strong><small>نجران، حي الضباط، شارع أبو بكر الصديق</small></span><span data-icon="arrow"></span></a></div>
   <form id="visit-form" action="/api/visits" method="post">
     <h3>طلب موعد زيارة</h3><p>يُعبّأ النموذج بواسطة ولي الأمر.</p>
+    <fieldset>
     <div class="fields">
     <label>اسم ولي الأمر<input name="name" autocomplete="name" placeholder="الاسم الكامل" required minlength="2" maxlength="100"></label>
     <label>رقم الجوال<input name="phone" type="tel" autocomplete="tel" placeholder="05XXXXXXXX" required maxlength="25" dir="ltr"></label>
@@ -70,9 +71,10 @@
     </div>
     <p class="privacy">تُستخدم بيانات التواصل لتنسيق هذه الزيارة.</p>
     <button class="button primary" type="submit">إرسال طلب الزيارة <span data-icon="arrow"></span></button>
+    </fieldset>
     <p id="form-status" role="status" aria-live="polite"></p>
   </form>
 </div></section>
 </main>
-<footer class="wrap"><a class="brand" href="#home"><img src="/assets/logo.webp" alt=""><span><strong>مدارس رواد التميز للتعليم</strong><small>نجران، المملكة العربية السعودية</small></span></a><a href="#home">العودة للأعلى ↑</a></footer>
+<footer class="wrap"><a class="brand" href="#home"><img src="assets/logo.webp" alt=""><span><strong>مدارس رواد التميز للتعليم</strong><small>نجران، المملكة العربية السعودية</small></span></a><a href="#home">العودة للأعلى ↑</a></footer>
 </body></html>

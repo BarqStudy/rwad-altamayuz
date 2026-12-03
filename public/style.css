@@ -102,3 +102,5 @@ footer .brand img{width:45px;height:45px}
 }
 @media(max-width:390px){.wrap{width:calc(100% - 28px)}.nav{gap:8px}.brand img{width:42px;height:42px}.brand strong{font-size:.9rem}.nav-cta svg{display:none}.fields{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+form fieldset{border:0;padding:0;margin:0;min-inline-size:0}
+form :disabled{cursor:default;opacity:.7}
